@@ -2,7 +2,13 @@
 
 Minimal **Application** (Python / FastAPI) + **ONLYOFFICE Document Server** stack for local evaluation.
 
-Architecture diagram: `docs/architecture-portal-onlyoffice.drawio`
+## Architecture
+
+<p align="center">
+  <img src="./docs/architecture-portal-onlyoffice.png" alt="Architecture diagram" width="100%" />
+</p>
+
+Editable source: [`docs/architecture-portal-onlyoffice.drawio`](./docs/architecture-portal-onlyoffice.drawio) (re-export PNG after diagram edits).
 
 ## Stack
 

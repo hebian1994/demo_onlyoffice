@@ -81,7 +81,7 @@
         <mxCell id="p-files" value="Document Repository&#xa;&#xa;Upload / Listing&#xa;Access Control" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=#2563EB;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="330" y="380" width="180" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="p-oo" value="Editor Integration&#xa;&#xa;Editor configuration&#xa;JWT signing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9E0B32;strokeColor=#9E0B32;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="p-oo" value="Editor Integration&#xa;&#xa;Editor configuration&#xa;JWT signing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1D4ED8;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="380" width="200" height="100" as="geometry"/>
         </mxCell>
         <mxCell id="p-api" value="Integration API&#xa;&#xa;Document download&#xa;Save callback endpoint" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
