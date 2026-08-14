@@ -1,0 +1,219 @@
+<mxfile host="app.diagrams.net" agent="Cursor" version="24.7.8" type="device">
+  <diagram id="doc-collab-arch" name="Document Collaboration Architecture">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1180" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- White page background -->
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E5E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1640" height="1140" as="geometry"/>
+        </mxCell>
+
+        <!-- Red accent bar -->
+        <mxCell id="accent" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="8" height="1140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="title" value="Document Collaboration Demo" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#2D2D2D;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="80" y="40" width="900" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Logical Architecture  ·  Application Service + ONLYOFFICE Document Server  ·  Local / LAN Deployment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#58595B;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="80" y="78" width="980" height="24" as="geometry"/>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="leg1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="48" width="18" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="legt1" value="Internally developed application" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="44" width="240" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2D2D2D;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="76" width="18" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="legt2" value="Third-party document engine" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="72" width="240" height="24" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== 1 Presentation ===== -->
+        <mxCell id="b1" value="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2563EB;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="36" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="L1bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D0D0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="120" width="1520" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="L1bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="92" y="120" width="1520" height="4" as="geometry"/>
+        </mxCell>
+        <mxCell id="L1t" value="Presentation Layer — End-User Access (Browser)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#2D2D2D;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="112" y="132" width="700" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1" value="End User&#xa;Edit Role" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.5;fontSize=13;fontColor=#2D2D2D;fontStyle=1;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="175" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2" value="End User&#xa;Edit Role" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.5;fontSize=13;fontColor=#2D2D2D;fontStyle=1;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="175" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3" value="End User&#xa;View Role" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#58595B;strokeWidth=1.5;fontSize=13;fontColor=#2D2D2D;fontStyle=1;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="480" y="175" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="cnote" value="Browser clients access the application over HTTP(S).&#xa;Editor UI assets are loaded from the Document Server." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#58595B;" vertex="1" parent="1">
+          <mxGeometry x="680" y="195" width="480" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== 2 Application ===== -->
+        <mxCell id="b2" value="2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2563EB;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="36" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="L2bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D0D0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="320" width="900" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="L2bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="92" y="320" width="900" height="4" as="geometry"/>
+        </mxCell>
+        <mxCell id="L2t" value="Application Layer — Document Management Service" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="112" y="332" width="700" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-auth" value="Identity &amp; Access&#xa;&#xa;Authentication&#xa;Roles / Session" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=#2563EB;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="120" y="380" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-files" value="Document Repository&#xa;&#xa;Upload / Listing&#xa;Access Control" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=#2563EB;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="380" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-oo" value="Editor Integration&#xa;&#xa;Editor configuration&#xa;JWT signing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9E0B32;strokeColor=#9E0B32;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="380" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-api" value="Integration API&#xa;&#xa;Document download&#xa;Save callback endpoint" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="770" y="380" width="190" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-note" value="Responsibilities: authentication, authorization, document storage metadata, and editor session bootstrap.&#xa;Office binary parsing and rendering are delegated to the Document Server." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#58595B;" vertex="1" parent="1">
+          <mxGeometry x="120" y="510" width="840" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== 3 Document Engine ===== -->
+        <mxCell id="b3" value="3" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2D2D2D;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1024" y="330" width="36" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="L3bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D0D0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1076" y="320" width="536" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="L3bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2D2D2D;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1076" y="320" width="536" height="4" as="geometry"/>
+        </mxCell>
+        <mxCell id="L3t" value="Document Engine — ONLYOFFICE Document Server" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="1096" y="332" width="480" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds1" value="Web Editors&#xa;Word · Excel · PowerPoint" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2D2D2D;strokeColor=#2D2D2D;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="380" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds2" value="Collaborative Session&#xa;Shared document key" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2D2D2D;strokeColor=#2D2D2D;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="380" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds3" value="Working Cache&#xa;In-session document copy" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2D2D2D;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="490" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds4" value="Token Validation&#xa;JWT from Application Layer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2D2D2D;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="490" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== 4 Data ===== -->
+        <mxCell id="b4" value="4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2563EB;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="640" width="36" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="L4bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D0D0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="630" width="1520" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="L4bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="92" y="630" width="1520" height="4" as="geometry"/>
+        </mxCell>
+        <mxCell id="L4t" value="Data Layer — Persistent Storage" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="112" y="642" width="480" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="st1" value="File Storage&#xa;Office document binaries" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#58595B;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="690" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="st2" value="Metadata Database&#xa;Users · Documents · Versions · ACL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#58595B;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="690" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="st3" value="Configuration Secrets&#xa;JWT secret · Session secret" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#58595B;strokeWidth=1.5;fontColor=#2D2D2D;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="690" width="280" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Runtime -->
+        <mxCell id="flowtitle" value="Runtime Interaction Sequences" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=14;fontStyle=1;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="92" y="810" width="360" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f1" value="Document Open" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="860" width="150" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="f1t" value="1. Client requests editor page from Application Layer&#xa;2. Application returns editor configuration and JWT&#xa;3. Client loads Document Server editor resources&#xa;4. Document Server retrieves file via Integration API&#xa;5. Concurrent editors join one session (shared key)" style="text;html=1;align=left;fontSize=11;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="92" y="908" width="440" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2" value="Document Save" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="860" width="150" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2t" value="1. Document Server invokes save callback&#xa;2. Application retrieves updated binary from engine&#xa;3. Application persists file and increments version&#xa;4. Application acknowledges successful save" style="text;html=1;align=left;fontSize=11;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="560" y="908" width="400" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f3" value="Licensing Notes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2D2D2D;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="860" width="150" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="f3t" value="Application Layer: internally developed component&#xa;Document Server Community: evaluation / internal use&#xa;Commercial redistribution and white-labelling&#xa;require ONLYOFFICE Developer / commercial licence" style="text;html=1;align=left;fontSize=11;fontColor=#2D2D2D;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="908" width="420" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#58595B;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="c2" target="p-files">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1l" value="Application access" style="edgeLabel;html=1;align=center;fontSize=10;fontColor=#58595B;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="a1">
+          <mxGeometry x="-0.1" relative="1" as="geometry"><mxPoint as="offset"/></mxGeometry>
+        </mxCell>
+
+        <mxCell id="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2D2D2D;strokeWidth=1.5;endArrow=block;endFill=1;dashed=1;dashPattern=8 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c2" target="ds1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="305"/>
+              <mxPoint x="1210" y="305"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2l" value="Editor resources" style="edgeLabel;html=1;align=center;fontSize=10;fontColor=#2D2D2D;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="a2">
+          <mxGeometry x="0.25" relative="1" as="geometry"><mxPoint y="-12" as="offset"/></mxGeometry>
+        </mxCell>
+
+        <mxCell id="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="p-oo" target="ds4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="575"/>
+              <mxPoint x="1460" y="575"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a3l" value="Config + JWT" style="edgeLabel;html=1;align=center;fontSize=10;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;fontStyle=1;" vertex="1" connectable="0" parent="a3">
+          <mxGeometry x="0.2" relative="1" as="geometry"><mxPoint y="12" as="offset"/></mxGeometry>
+        </mxCell>
+
+        <mxCell id="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ds3" target="p-api">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1210" y="618"/>
+              <mxPoint x="865" y="618"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4l" value="File fetch / save callback" style="edgeLabel;html=1;align=center;fontSize=10;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;fontStyle=1;" vertex="1" connectable="0" parent="a4">
+          <mxGeometry x="-0.05" relative="1" as="geometry"><mxPoint y="14" as="offset"/></mxGeometry>
+        </mxCell>
+
+        <mxCell id="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#58595B;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="p-files" target="st1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ t('login_title') }}</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body class="login-page">
+  <div class="panel login-card">
+    <div class="lang-row">
+      <form method="post" action="/set-lang" class="lang-form">
+        <input type="hidden" name="next" value="/login" />
+        <label>
+          {{ t('language') }}
+          <select name="lang" onchange="this.form.submit()">
+            {% for code, label in lang_options %}
+            <option value="{{ code }}" {% if code == lang %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+          </select>
+        </label>
+      </form>
+    </div>
+    <h1>{{ t('login_heading') }}</h1>
+    <p>{{ t('login_subtitle') }}</p>
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    <form class="stack" method="post" action="/login">
+      <label>{{ t('username') }}<input type="text" name="username" autocomplete="username" required autofocus /></label>
+      <label>{{ t('password') }}<input type="password" name="password" autocomplete="current-password" required /></label>
+      <button type="submit">{{ t('sign_in') }}</button>
+    </form>
+    <div class="accounts">
+      <div>{{ t('demo_accounts') }}</div>
+      <div><code>admin</code> / <code>Admin@2026</code> · {{ t('role_admin') }}</div>
+      <div><code>zhangsan</code> / <code>Zhang@2026</code> · Zhang San</div>
+      <div><code>lisi</code> / <code>Lisi@2026!</code> · Li Si</div>
+    </div>
+  </div>
+</body>
+</html>

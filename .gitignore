@@ -1,0 +1,21 @@
+# Local secrets / machine-specific
+.env
+.cookies*.txt
+.tmp_*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Runtime data (if ever mounted on host)
+application/data/
+*.db

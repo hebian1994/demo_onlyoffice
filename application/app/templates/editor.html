@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ doc.title }} · {{ t('edit_suffix') }}</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="{{ docs_api }}"></script>
+</head>
+<body>
+  <div class="editor-shell">
+    <div class="editor-bar">
+      <div>{{ doc.title }} · {{ user.display_name }}</div>
+      <a href="/">{{ t('back_library') }}</a>
+    </div>
+    <div id="editor"></div>
+  </div>
+  <script>
+    const config = {{ config | tojson }};
+    new DocsAPI.DocEditor("editor", config);
+  </script>
+</body>
+</html>
